@@ -1,0 +1,1 @@
+[Check issue #9](https://github.com/Venipa/ytmdesktop2/issues/9#issuecomment-1040015677)
