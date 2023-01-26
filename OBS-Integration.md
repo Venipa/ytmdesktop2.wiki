@@ -1,6 +1,6 @@
 ## Setting up
 
-1. first download the required resources from the front page https://github.com/Venipa/ytmdesktop2/blob/master/README.md
+1. first download the required resources from the front page [#obs-implementation](https://github.com/Venipa/ytmdesktop2#obs-implementation)
 2. extract the zip
 3. search for your obs shortcut or create a new one and append the flag `--disable-web-security` to the "Target" field (space between flags & target)
 ![image](https://user-images.githubusercontent.com/17952364/214956167-56a3a9c3-d0a6-4eb4-a2e9-4473c82ee8bf.png)
