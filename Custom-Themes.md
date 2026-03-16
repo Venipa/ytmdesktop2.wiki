@@ -1,6 +1,8 @@
 # Custom Theme Guide (SCSS)
 
-This guide explains how to use the built-in **Custom CSS** feature to create your own theme.
+The Custom CSS theme system is ready out of the box.
+
+> **By default, Custom CSS is enabled and a starter custom theme file is automatically created on first launch.**
 
 ## Requirements
 
@@ -14,24 +16,24 @@ Go to:
 - **Settings**
 - **Custom CSS**
 
-Enable:
+Available options:
 
 - **Enable Custom CSS**
 - **Update on Changes** (optional, recommended for live updates)
-
-Then select your stylesheet in **SCSS File**.
+- **SCSS File** (choose your `.scss` / `.sass` file)
 
 ## Default SCSS File Location
 
-If no custom file is configured, the app creates one automatically at:
+On first launch, if no custom file exists, the app creates one automatically at:
 
 - **Windows:** `C:\Users\<your-user>\Documents\ytmdesktop\custom.scss`
 - **macOS/Linux:** `<Documents>/ytmdesktop/custom.scss`
 
+The generated file includes a default starter theme so you can edit immediately.
+
 ## Quick Start Theme Example
 
-Originally a default custom.scss theme is saved into your documents upon your first launch.
-Otherwise here is an example, Paste this into your `custom.scss`:
+Replace or extend your `custom.scss` with this:
 
 ```scss
 $playerBarBg: #101216;
